@@ -4,12 +4,12 @@ A code editor, reusable editing components and backend interfaces for
 [glass-ux](https://github.com/Dastari/glass-ux) applications. It is a component library: applications
 connect it to their own backend, or use just the editor. It ships no server software.
 
-Version 0.1.4. Install it from the release, beside glass-ux 0.19.19:
+Version 0.1.5. Install it from the release, beside glass-ux 0.19.19:
 
 ```sh
 pnpm add \
   https://github.com/Dastari/glass-ux/releases/download/v0.19.19/glass-ux-0.19.19.tgz \
-  https://github.com/Dastari/glass-ux-ide/releases/download/v0.1.4/glass-ux-ide-0.1.4.tgz
+  https://github.com/Dastari/glass-ux-ide/releases/download/v0.1.5/glass-ux-ide-0.1.5.tgz
 ```
 
 The [documentation site](https://dastari.github.io/glass-ux-ide/) has every component, the guides and
