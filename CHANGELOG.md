@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Uses glass-ux 0.19.21 and the matching docs kit, and needs 0.19.3 or later. The workbench's
+  Appearance dialog gains Glass optics and Corner shape from glass-ux 0.19.20, and Workspace window
+  shortcuts join the workbench's keymap alongside the performance fixes in Rail, TabBar,
+  ActionContextMenu and AppShell from 0.19.21.
+
 ## 0.1.5 (3 December 2026)
 
 - Uses glass-ux 0.19.19 (up from 0.19.11) and the matching docs kit, and needs 0.19.3 or later.
