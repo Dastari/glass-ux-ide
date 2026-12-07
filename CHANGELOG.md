@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Uses glass-ux 0.19.27 and the matching docs kit, and needs 0.19.3 or later. Light Flat gains
+- Uses glass-ux 0.19.28 and the matching docs kit, and needs 0.19.3 or later. Light Flat gains
   glass-ux's neutral recessed surface ladder across palettes (0.19.25), and code windows gain its
   inset focus-ring fixes in window bars and fill bodies (0.19.24).
 
