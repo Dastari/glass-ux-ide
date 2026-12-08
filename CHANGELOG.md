@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Uses glass-ux 0.20.0 and the matching docs kit, and widens the peer range to `>=0.19.3 <0.21`.
+- Uses glass-ux 0.20.1 and the matching docs kit, and widens the peer range to `>=0.19.3 <0.21`.
   Light Flat gains glass-ux's neutral recessed surface ladder across palettes (0.19.25), and code
   windows gain its inset focus-ring fixes in window bars and fill bodies (0.19.24).
 
